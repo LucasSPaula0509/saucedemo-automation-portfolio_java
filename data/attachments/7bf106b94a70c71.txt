@@ -1,0 +1,22 @@
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 206
+cache-control: max-age=600
+content-encoding: gzip
+content-length: 725
+content-type: text/html; charset=utf-8
+date: Sat, 12 Dec 2026 05:12:06 GMT
+etag: W/"6b157a2c-545"
+expires: Sun, 06 Dec 2026 15:17:31 GMT
+last-modified: Sun, 06 Dec 2026 15:07:24 GMT
+server: GitHub.com
+vary: Accept-Encoding
+via: 1.1 varnish
+x-cache: HIT
+x-cache-hits: 2
+x-fastly-request-id: 36df340f06b83a1df5644fe3f97711c060fa1b67
+x-github-edge-region: westus2
+x-github-request-id: D95E:F654C:953C0:1041CC:6B157AE5
+x-proxy-cache: HIT
+x-served-by: cache-bfi-krnt7300070-BFI
+x-timer: S1797052327.634758,VS0,VE1
